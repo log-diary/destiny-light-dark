@@ -89,8 +89,10 @@ const powers = [
 ];
 
 export default function Home() {
+  const assetPrefix = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
+
   return (
-    <main>
+    <main style={{ "--og-image": `url("${assetPrefix}/og.png")` } as React.CSSProperties}>
       <nav className="nav" aria-label="주요 탐색">
         <a className="brand" href="#top" aria-label="Destiny II 처음으로">
           <span>DESTINY</span><i>II</i>

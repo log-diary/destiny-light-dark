@@ -15,7 +15,7 @@ body {
   margin: 0;
   background: var(--ink);
   color: var(--paper);
-  font-family: var(--font-geist-sans), "Noto Sans KR", "Malgun Gothic", sans-serif;
+  font-family: var(--font-geist-sans, Arial), "Noto Sans KR", "Malgun Gothic", sans-serif;
   overflow-x: hidden;
 }
 ::selection { background: var(--paper); color: var(--ink); }
@@ -45,7 +45,7 @@ a { color: inherit; text-decoration: none; }
 .navCta span { margin-left: 10px; }
 
 .hero { position: relative; min-height: 820px; height: 100svh; overflow: hidden; isolation: isolate; }
-.heroImage { position: absolute; inset: 0; background: url("/og.png") 62% center / cover no-repeat; transform: scale(1.018); animation: heroReveal 1.8s cubic-bezier(.2,.8,.2,1) both; }
+.heroImage { position: absolute; inset: 0; background: var(--og-image) 62% center / cover no-repeat; transform: scale(1.018); animation: heroReveal 1.8s cubic-bezier(.2,.8,.2,1) both; }
 @keyframes heroReveal { from { opacity: 0; transform: scale(1.08); } to { opacity: 1; transform: scale(1.018); } }
 .heroShade { position: absolute; inset: 0; background: linear-gradient(90deg, rgba(3,6,9,.96) 0%, rgba(3,6,9,.82) 26%, rgba(3,6,9,.12) 62%), linear-gradient(0deg, rgba(3,6,9,.72), transparent 42%); }
 .heroCopy { position: absolute; z-index: 2; left: clamp(28px, 7vw, 118px); top: 50%; transform: translateY(-45%); animation: copyUp 1s .35s both; }
@@ -56,7 +56,7 @@ a { color: inherit; text-decoration: none; }
 .hero h1 em { color: var(--gold); font-family: Georgia, serif; font-style: normal; letter-spacing: -.05em; }
 .heroKo { margin: 40px 0 0; font-size: clamp(17px, 1.55vw, 25px); font-weight: 300; letter-spacing: .52em; color: #e8d3a5; }
 .heroLead { margin: 34px 0 0; color: #bbc0c4; font-weight: 300; font-size: clamp(14px, 1.1vw, 18px); line-height: 1.9; letter-spacing: .05em; }
-.heroMeta { position: absolute; z-index: 2; right: clamp(24px, 4vw, 68px); bottom: 42px; display: flex; gap: 34px; color: rgba(255,255,255,.55); font-family: var(--font-geist-mono); font-size: 9px; letter-spacing: .18em; writing-mode: vertical-rl; }
+.heroMeta { position: absolute; z-index: 2; right: clamp(24px, 4vw, 68px); bottom: 42px; display: flex; gap: 34px; color: rgba(255,255,255,.55); font-family: var(--font-geist-mono, Consolas); font-size: 9px; letter-spacing: .18em; writing-mode: vertical-rl; }
 .scrollCue { position: absolute; z-index: 2; left: 50%; bottom: 0; transform: translateX(-50%); display: flex; flex-direction: column; align-items: center; gap: 15px; color: rgba(255,255,255,.6); font-family: var(--font-geist-mono); font-size: 8px; letter-spacing: .24em; }
 .scrollCue i { width: 1px; height: 38px; background: linear-gradient(#fff, transparent); animation: pulse 2s infinite; }
 @keyframes pulse { 50% { opacity: .25; } }
@@ -141,7 +141,7 @@ a { color: inherit; text-decoration: none; }
 .neomuna .worldArt::before { content: ""; position: absolute; inset: 9% -5% 0; background: repeating-linear-gradient(90deg, transparent 0 9%, rgba(79,222,234,.32) 9.2% 9.5%, transparent 9.7% 12%), repeating-linear-gradient(0deg, transparent 0 13%, rgba(227,75,223,.2) 13.2% 13.7%, transparent 14% 18%); transform: perspective(500px) rotateX(35deg) rotateZ(-7deg); }
 .throne .worldArt { background: radial-gradient(ellipse at 50% 35%, rgba(190,235,180,.7), transparent 25%), linear-gradient(145deg, transparent 38%, rgba(173,203,156,.32) 38.5%, transparent 39%), linear-gradient(25deg, #07100f, #26433b 50%, #0a1010); }
 .throne .worldArt::before { content: ""; position: absolute; left: 24%; right: 24%; top: 8%; bottom: 7%; border: 1px solid rgba(211,235,205,.5); clip-path: polygon(50% 0, 100% 33%, 86% 100%, 14% 100%, 0 33%); box-shadow: inset 0 0 80px rgba(196,229,172,.18); }
-.pale .worldArt { background: url("/og.png") 68% 53% / cover no-repeat; filter: saturate(.65) brightness(.8); }
+.pale .worldArt { background: var(--og-image) 68% 53% / cover no-repeat; filter: saturate(.65) brightness(.8); }
 .pale .worldArt::after { content: ""; position: absolute; inset: 0; background: radial-gradient(circle at 68% 35%, rgba(255,249,218,.1), rgba(237,213,150,.2) 1%, transparent 20%); }
 
 .powers { min-height: 900px; display: grid; grid-template-columns: .9fr 1fr 1.05fr; align-items: center; gap: clamp(42px, 6vw, 100px); background: #080b0f; overflow: hidden; }
